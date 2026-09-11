@@ -1,14 +1,4 @@
-[![Total Commits](https://badgen.net/github/commits/USERNAME/REPO?label=Total%20Commits&color=blue)](https://github.com/USERNAME/REPO/commits)[![Medium](https://img.shields.io/badge/Medium-0D1B2A?style=for-the-badge&logo=medium&logoColor=A8D8EA)](https://medium.com/@YOUR_MEDIUM)
-[![Twitter](https://img.shields.io/badge/Twitter-0D1B2A?style=for-the-badge&logo=x&logoColor=A8D8EA)](https://twitter.com/YOUR_TWITTER)
-[![Gmail](https://img.shields.io/badge/Gmail-0D1B2A?style=for-the-badge&logo=gmail&logoColor=EA4335)](mailto:your.email@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-0D1B2A?style=for-the-badge&logo=vercel&logoColor=7EC8E3)](https://yourportfolio.com)
-
-</div>
-
----
-
-<!-- ═══════════════════════════════════════════════════════════ -->
-<!--              RANDOM DATA SCIENCE QUOTE                     -->
+[![Fancy Stats](https://fancy-readme-stats.vercel.app/api?username=USERNAME&theme=beach&show_icons=true&include_all_commits=true)](https://github.com/maximjsx/fancy-readme-stats)
 <!-- ═══════════════════════════════════════════════════════════ -->
 
 <div align="center">
