@@ -1,20 +1,4 @@
-[![Commits](https://badgen.net/github/commits/USERNAME/REPO)](https://github.com/USERNAME/REPO/commits)ofile-trophy.vercel.app/?username=YOUR_USERNAME&theme=darkhub&column=7&margin-w=10&margin-h=10&no-bg=true&title=Stars,Followers,Commits,Repositories,PullRequest,Issues,Reviews)](https://github.com/ryo-ma/github-profile-trophy)
-
-</div>
-
----
-
-<!-- ═══════════════════════════════════════════════════════════ -->
-<!--                 CONNECT WITH ME                            -->
-<!-- ═══════════════════════════════════════════════════════════ -->
-
-## 🌐 Connect with Me
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0D1B2A?style=for-the-badge&logo=linkedin&logoColor=0A66C2)](https://linkedin.com/in/YOUR_LINKEDIN)
-[![Kaggle](https://img.shields.io/badge/Kaggle-0D1B2A?style=for-the-badge&logo=kaggle&logoColor=20BEFF)](https://kaggle.com/YOUR_KAGGLE)
-[![Medium](https://img.shields.io/badge/Medium-0D1B2A?style=for-the-badge&logo=medium&logoColor=A8D8EA)](https://medium.com/@YOUR_MEDIUM)
+[![Total Commits](https://badgen.net/github/commits/USERNAME/REPO?label=Total%20Commits&color=blue)](https://github.com/USERNAME/REPO/commits)[![Medium](https://img.shields.io/badge/Medium-0D1B2A?style=for-the-badge&logo=medium&logoColor=A8D8EA)](https://medium.com/@YOUR_MEDIUM)
 [![Twitter](https://img.shields.io/badge/Twitter-0D1B2A?style=for-the-badge&logo=x&logoColor=A8D8EA)](https://twitter.com/YOUR_TWITTER)
 [![Gmail](https://img.shields.io/badge/Gmail-0D1B2A?style=for-the-badge&logo=gmail&logoColor=EA4335)](mailto:your.email@gmail.com)
 [![Portfolio](https://img.shields.io/badge/Portfolio-0D1B2A?style=for-the-badge&logo=vercel&logoColor=7EC8E3)](https://yourportfolio.com)
