@@ -8,13 +8,6 @@
 
 <br/>
 
-<!-- Snake Contribution Graph -->
-### 🐍 Watch my contributions get eaten!
-
-![Snake animation](https://github.com/YOUR_USERNAME/YOUR_USERNAME/blob/output/github-contribution-grid-snake-dark.svg)
-
-<br/>
-
 <!-- Footer Wave -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:16213E,50:1B2A4A,100:0D1B2A&height=120&section=footer" width="100%"/>
 
