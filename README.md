@@ -1,4 +1,4 @@
-[![Fancy Profile Card](https://fancy-readme-stats.vercel.app/api?username=adzkya-fajri&theme=beach&show_icons=true&title=spleve&include_all_commits=true&show_icons=true)]
+![Fancy Profile Card](https://fancy-readme-stats.vercel.app/api?username=adzkya-fajri&theme=beach&show_icons=true&title=spleve&include_all_commits=true&show_icons=true)
 
 <!-- ═══════════════════════════════════════════════════════════ -->
 
