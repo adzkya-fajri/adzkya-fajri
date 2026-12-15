@@ -1,4 +1,5 @@
-[![Fancy Stats](https://fancy-readme-stats.vercel.app/api?username=USERNAME&theme=beach&show_icons=true&include_all_commits=true)](https://github.com/maximjsx/fancy-readme-stats)
+[![Fancy Profile Card](https://fancy-readme-stats.vercel.app/api?username=adzkya-fajri&theme=beach&show_icons=true&title=spleve&include_all_commits=true&show_icons=true)]
+
 <!-- ═══════════════════════════════════════════════════════════ -->
 
 <div align="center">
